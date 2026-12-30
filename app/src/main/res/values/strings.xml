@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Tunex</string>
+    <string name="app_name">F2 Equalizer</string>
     
     <!-- Notification -->
     <string name="notification_channel_name">Audio Processing</string>
