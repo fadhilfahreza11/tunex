@@ -262,7 +262,7 @@ fun SettingsScreen(
                 
                 // Credits
                 Text(
-                    text = "Made with ❤️ for audiophiles",
+                    text = "by fadhilfahreza11",
                     style = TunexTypography.bodySmall,
                     color = TextTertiary,
                     modifier = Modifier.align(Alignment.CenterHorizontally)
