@@ -274,7 +274,7 @@ private fun HomeHeader(
     ) {
         Column {
             Text(
-                text = "TUNEX",
+                text = "F2 Equalizer",
                 style = TunexTypography.headlineMedium,
                 color = TextPrimary
             )
